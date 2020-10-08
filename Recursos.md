@@ -38,3 +38,18 @@
 * Ponta Grossa (6)
 * Santa Helena (0)
 * Toledo (1)
+
+### Número de pós-graduações ###
+* Apucarana (3)
+* Campo Mourão (6)
+* Cornélio Procópio (8)
+* Curitiba (18)
+* Dois Vizinhos (3)
+* Francisco Beltrão (2)
+* Guarapuava (0)
+* Londrina (5)
+* Medianeira (6)
+* Pato Branco (9)
+* Ponta Grossa (8)
+* Santa Helena (1)
+* Toledo (3)

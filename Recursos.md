@@ -23,3 +23,18 @@
 * Ponta Grossa (10)
 * Santa Helena (3)
 * Toledo (7)
+
+### Número de especializações ###
+Apucarana (2)
+Campo Mourão (1)
+Cornélio Procópio (9)
+Curitiba (48)
+Dois Vizinhos (3)
+Francisco Beltrão (3)
+Guarapuava (2)
+Londrina (4)
+Medianeira (12)
+Pato Branco (9)
+Ponta Grossa (6)
+Santa Helena (0)
+Toledo (1)

@@ -64,8 +64,6 @@
 
 ### [Obras](http://portal.utfpr.edu.br/planejamento-e-administracao/planejamento/estrutura-fisica-e-obras)
 
-### Concursos
-* http://portal.utfpr.edu.br/editais/concursos#b_start=0
+### [Concursos](http://portal.utfpr.edu.br/editais/concursos#b_start=0)
 
-### Contatos dos DERACs
-* http://portal.utfpr.edu.br/secretaria/contatos
+### [Contatos dos DERACs](http://portal.utfpr.edu.br/secretaria/contatos)

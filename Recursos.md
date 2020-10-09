@@ -55,10 +55,10 @@
 * Toledo (3)
 
 ### Atléticas (Engenharia)
-* https://www.facebook.com/xiidemarco/
-* https://www.facebook.com/atleticademoniosdocampo/
-* https://www.facebook.com/atleticafuriaxv/
-* https://www.facebook.com/avalancheutfpr/
+* [Apucarana](https://www.facebook.com/xiidemarco/)
+* [Campo Mourão](https://www.facebook.com/atleticademoniosdocampo/)
+* [Cornélio Procopio](https://www.facebook.com/atleticafuriaxv/)
+* [Curitiba](https://www.facebook.com/avalancheutfpr/)
 
 ### Caso seja útil
 

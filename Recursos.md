@@ -54,10 +54,10 @@
 * Santa Helena (1)
 * Toledo (3)
 
-Contatos dos DERACs
+# Contatos dos DERACs
 http://portal.utfpr.edu.br/secretaria/contatos
 
-Atléticas (Engenharia)
+# Atléticas (Engenharia)
 https://www.facebook.com/xiidemarco/
 https://www.facebook.com/atleticademoniosdocampo/
 https://www.facebook.com/atleticafuriaxv/

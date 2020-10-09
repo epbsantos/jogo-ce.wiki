@@ -62,8 +62,7 @@
 
 ### Caso seja útil
 
-### Obras
-* http://portal.utfpr.edu.br/planejamento-e-administracao/planejamento/estrutura-fisica-e-obras
+### [Obras](http://portal.utfpr.edu.br/planejamento-e-administracao/planejamento/estrutura-fisica-e-obras)
 
 ### Concursos
 * http://portal.utfpr.edu.br/editais/concursos#b_start=0

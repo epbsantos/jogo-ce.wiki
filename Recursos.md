@@ -67,3 +67,5 @@
 ### [Concursos](http://portal.utfpr.edu.br/editais/concursos#b_start=0)
 
 ### [Contatos dos DERACs](http://portal.utfpr.edu.br/secretaria/contatos)
+
+### [Laboratórios](http://portal.utfpr.edu.br/pesquisa-e-pos-graduacao/laboratorios-multiusuarios/laboratorios)

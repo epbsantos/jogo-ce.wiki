@@ -2,8 +2,9 @@
 
 ### Categorias
 1. Secretaria
-1. Atlética
-1. Café ???
+2. Atlética
+3. Café ???
+4. Ouvidoria (DDD da cidade)
 
 
 
@@ -37,3 +38,19 @@
 11.
 12.
 13.
+
+
+### Ouvidoria (DDD da cidade)
+1. 43
+2. 44
+3. 43
+4. 41
+5. 46
+6. 46
+7. 42
+8. 43
+9. 45
+10. 46
+11. 42
+12. 45
+13. 45

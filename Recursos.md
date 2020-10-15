@@ -65,6 +65,15 @@
 * [Campo Mourão](https://www.facebook.com/atleticademoniosdocampo/)
 * [Cornélio Procopio](https://www.facebook.com/atleticafuriaxv/)
 * [Curitiba](https://www.facebook.com/avalancheutfpr/)
+* [Dois Vizinhos](https://www.facebook.com/AAADoisVizinhos/)
+* [Francisco Beltrão](https://www.facebook.com/atleticautfpraaae/)
+* [Guarapuava](https://www.facebook.com/atleticautfprgp/)
+* [Londrina](https://www.facebook.com/atleticautfprlondrina/)
+* [Medianeira](https://www.facebook.com/atleticaengenharia.utfprmedianeira/)
+* [Pato Branco](https://www.facebook.com/atleticapatobranco/)
+* [Ponta Grossa](https://www.facebook.com/javasutfpr/)
+* Santa Helena ?
+* [Toledo](https://www.facebook.com/aaaeRAPOSA/)
 
 ### Caso seja útil
 

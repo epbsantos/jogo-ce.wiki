@@ -1,9 +1,9 @@
 ## Lista de dicas
 
 ### Categorias
-1 - Secretaria
-2 - Atlética
-3 - Café ???
+1. Secretaria
+1. Atlética
+1. Café ???
 
 
 

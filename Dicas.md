@@ -8,3 +8,7 @@
 
 
 ### Dicas da Secretaria (Número de cursos de cada câmpus)
+
+
+
+### Dicas da Atlética (Nome da atlética e a logo)

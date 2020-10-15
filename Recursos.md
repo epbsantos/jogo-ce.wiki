@@ -7,6 +7,10 @@
 * Propaganda? (onde colocar, tipos)
 
 
+### Mapa
+![](http://portal.utfpr.edu.br/planejamento-e-administracao/planejamento/estrutura-fisica-e-obras/arquivos/map_parana_final.jpg/@@images/79b5d92b-4504-427a-95d3-2df5a0813bae.jpeg)
+
+
 ### Para o Jogo ###
 * Os dados estarem em um [banco sqlite](https://medium.com/@rizasif92/sqlite-and-unity-how-to-do-it-right-31991712190)
 

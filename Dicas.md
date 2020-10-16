@@ -41,8 +41,8 @@
 
 
 ### Ouvidoria (DDD da cidade)
-1. 43
-2. 44
+1. Me ligaram de um telefone iniciado em 43 falando que essa pessoa pode estar em uma reunião lá.
+2. Um amigo meu que tem DDD 44 esteve com essa pessoa em um almoço hoje.
 3. 43
 4. 41
 5. 46

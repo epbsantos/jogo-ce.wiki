@@ -37,12 +37,12 @@
 
 
 ### Dicas da Atlética (Nome da atlética e a logo)
-**2.**DEMÔNIOS DO CAMPO:
+**2.** DEMÔNIOS DO CAMPO:
 Cidade: Campo Mourão
 Mascote: Demônio da Tazmania
 Cores: Amarelo e Vermelho
 
-**3.**XV DE MARÇO (FÚRIA):
+**3.** XV DE MARÇO (FÚRIA):
 Cidade: Cornélio Procópio
 Mascote: Rinoceronte
 Cores: Preto e Amarelo
@@ -52,22 +52,22 @@ Cidade: Curitiba
 Mascote: Urso Polar
 Cores: Azul e Amarelo
 
-**9.**XVIII DE MARÇO:
+**9.** XVIII DE MARÇO:
 Cidade: Medianeira
 Mascote: Porcão
 Cores: Amarelo e Preto
 
-**10.**PATO:
+**10.** PATO:
 Cidade: Pato Branco
 Mascote: Pato
 Cores: Verde e Branco
 
-**11.**XV DE OUTUBRO:
+**11.** XV DE OUTUBRO:
 Cidade: Ponta Grossa
 Mascote: Urubu
 Cores: Verde e Preto
 
-**13.**RAPOSA:
+**13.** RAPOSA:
 Cidade: Toledo
 Mascote: Raposa
 Cores: Bordô e Laranja

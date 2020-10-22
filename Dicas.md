@@ -10,6 +10,7 @@
 
 ### Dicas da Secretaria (Número de cursos de cada câmpus)
 **1.** Eu ouvi dizer que a pessoa que você procura foi para o câmpus que tem 7 cursos de graduação, 2 especializações e 3 pós-graduações.(apucarana)
+
 **2.** Eu ouvi dizer que a pessoa que você procura foi para o câmpus que tem um curso técnico integrado em informática, 8 cursos de graduação, 1 especialização e 6 pós-graduações.(campo mourão)
 **3.** Eu ouvi dizer que a pessoa que você procura foi para o câmpus que tem 8 cursos de graduação, 9 especializações e 8 pós-graduações.(cornelio procopio)
 **4.** Eu ouvi dizer que a pessoa que você procura foi para o câmpus que tem 24 cursos de graduação, 48 especializações e 18 pós-graduações. (curitiba)

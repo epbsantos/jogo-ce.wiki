@@ -37,6 +37,11 @@
 
 
 ### Dicas da Atlética (Nome da atlética e a logo)
+**1.** XII DE MARÇO:
+Cidade: Apucarana
+Mascote: Pantera Negra
+Cores: Preto, Vermelho e Amarelo.
+
 **2.** DEMÔNIOS DO CAMPO:
 Cidade: Campo Mourão
 Mascote: Demônio da Tazmania
@@ -51,6 +56,11 @@ Cores: Preto e Amarelo
 Cidade: Curitiba
 Mascote: Urso Polar
 Cores: Azul e Amarelo
+
+**8.** XXVI DE NOVEMBRO:
+Cidade: Londrina
+Mascote: Gorila
+Cores: Vermelho, Amarelo e Preto
 
 **9.** XVIII DE MARÇO:
 Cidade: Medianeira

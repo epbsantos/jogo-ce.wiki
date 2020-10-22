@@ -89,9 +89,9 @@ Cores: Bordô e Laranja
 3. Eu tenho um amigo que mostrou a foto dessa pessoa em um evento, mas apenas consegui ver que o DDD de contato era 43.
 4. Eu vi na tv que essa pessoa está participando de um projeto bacana no Câmpus em que ela está, só consigo lembrar que o DDD do telefone para doações era 41.
 5. Eu vi a foto da pessoa que você está procurando em uma noticia sobre uma palestra no meu Facebook, como estava com pressa só li que o DDD de contato deles era 46.
-6. 46
-7. 42
-8. 43
+6. No meu grupo de WhatsApp um número com DDD 46 disse estar feliz por aprender tanto em uma aula hoje com essa pessoa.
+7. Li em um jornal que essa pessoa está apoiando uma iniciativa importante na comunidade em que ela está, mas infelizmente estou com falhas na memória e só consigo lembrar que o DDD do telefone deles é 42.
+8. Eu vi hoje uma foto enviada por um número com DDD 43 no WhatsApp onde essa pessoa aparece lendo algo em uma biblioteca.
 9. 45
 10. 46
 11. 42

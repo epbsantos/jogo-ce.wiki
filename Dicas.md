@@ -88,7 +88,7 @@ Cores: Bordô e Laranja
 2. Um conhecido meu me disse que esteve com a pessoa que você procura em um almoço hoje no RU, infelizmente não sei onde ele estuda, mas o seu DDD é 44.
 3. Eu tenho um amigo que mostrou a foto dessa pessoa em um evento, mas apenas consegui ver que o DDD de contato era 43.
 4. Eu vi na tv que essa pessoa está participando de um projeto bacana no Câmpus em que ela está, só consigo lembrar que o DDD do telefone para doações era 41.
-5. 46
+5. Eu vi a foto da pessoa que você está procurando em uma noticia sobre uma palestra no meu Facebook, como estava com pressa só li que o DDD de contato deles era 46.
 6. 46
 7. 42
 8. 43

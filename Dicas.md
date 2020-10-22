@@ -84,10 +84,10 @@ Cores: Bordô e Laranja
 
 
 ### Ouvidoria (DDD da cidade)
-1. Me ligaram de um telefone iniciado em 43 falando que essa pessoa pode estar em uma reunião lá.
-2. Um amigo meu que tem DDD 44 esteve com essa pessoa em um almoço hoje.
-3. 43
-4. 41
+1. Estou em um grupo de WhatsApp em que um número de DDD 43 enviou uma mensagem que essa pessoa está em uma reunião importante lá.
+2. Um conhecido meu me disse que esteve com a pessoa que você procura em um almoço hoje no RU, infelizmente não sei onde ele estuda, mas o seu DDD é 44.
+3. Eu tenho um amigo que mostrou a foto dessa pessoa em um evento, mas apenas consegui ver que o DDD de contato era 43.
+4. Eu vi na tv que essa pessoa está participando de um projeto bacana no Câmpus em que ela está, só consigo lembrar que o DDD do telefone para doações era 41.
 5. 46
 6. 46
 7. 42

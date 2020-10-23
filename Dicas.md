@@ -92,8 +92,8 @@ Cores: Bordô e Laranja
 6. No meu grupo de WhatsApp um número com DDD 46 disse estar feliz por aprender tanto em uma aula hoje com essa pessoa.
 7. Li em um jornal que essa pessoa está apoiando uma iniciativa importante na comunidade em que ela está, mas infelizmente estou com falhas na memória e só consigo lembrar que o DDD do telefone deles é 42.
 8. Eu vi hoje uma foto enviada por um número com DDD 43 no WhatsApp onde essa pessoa aparece lendo algo em uma biblioteca.
-9. 45
-10. 46
-11. 42
-12. 45
-13. 45
+9. Eu vi que essa pessoa pegou um taxi aqui na frente, mas apenas lembro que o DDD do telefone escrito no carro era 45.
+10. Eu cheguei a ver uma foto dessa pessoa no Facebook onde ela convidava a todos para uma palestra, infelizmente só estou lembrando que o DDD de contato é 46.
+11. Eu vi em um grupo do WhatsApp uma foto dessa pessoa com alguns alunos, tive que apagar os dados do meu celular, mas lembro que o DDD do remetente era 42.
+12. Me convidaram por WhatsApp para um evento beneficente onde essa pessoa está, mas perdi meu celular e só sei que o DDD de lá é 45.
+13. Eu vi essa pessoa em uma foto no Facebook de uma Atlética, mas agora só lembro que o DDD de contato deles era 45.

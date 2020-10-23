@@ -5,6 +5,7 @@
 * Descrição de cada cidade, será mostrado quando chega na cidade (Início da atividade - ano, números de cursos, movimentos estudantil, sobre a cidade)
 * [Mapa dos campûs da UTFPR - 2017](http://www.utfpr.edu.br/comunicacao/design/mapa-parana-com-todos-os-campus-da-utfpr/mapa-campus-da-utfpr/view)
 * Artes de pessoas, locais, e dos câmpus. (pixelart ou/e fotos)
+> Arte de pessoas: [kenney: modular characters](https://www.kenney.nl/assets/modular-characters)
 * Propaganda? (onde colocar, tipos)
 
 

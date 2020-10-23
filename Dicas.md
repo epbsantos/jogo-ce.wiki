@@ -96,4 +96,4 @@ Cores: Bordô e Laranja
 10. Eu cheguei a ver uma foto dessa pessoa no Facebook onde ela convidava a todos para uma palestra, infelizmente só estou lembrando que o DDD de contato é 46.
 11. Eu vi em um grupo do WhatsApp uma foto dessa pessoa com alguns alunos, tive que apagar os dados do meu celular, mas lembro que o DDD do remetente era 42.
 12. Me convidaram por WhatsApp para um evento beneficente onde essa pessoa está, mas perdi meu celular e só sei que o DDD de lá é 45.
-13. Eu vi essa pessoa em uma foto no Facebook de uma Atlética, mas agora só lembro que o DDD de contato deles era 45.
+13. Eu acabei de ver essa pessoa em uma foto no Facebook de uma Atlética, não li a localidade dela, mas vi que o DDD de contato era 45.

@@ -80,9 +80,7 @@
 ### SOBRE
 UTFPR - Câmpus Apucarana
 
-O Câmpus Apucarana da Universidade Tecnológica Federal do Paraná completa, em 2020, 13 anos de atividade no município, oferecendo um ensino público, gratuito e de qualidade à Apucarana e região. São ofertados, atualmente, sete Cursos de Graduação no Câmpus, além de dois em nível de Especialização e três de Pós-Graduação. A Instituição recebe alunos de outras regiões do Paraná e do Brasil, que chegam buscando um ensino público de qualidade.
-Faz parte do Câmpus a Atlética das Engenharias XII de Março.
-O contato do DERAC - AP é (43) 3162-1240 ou derac-ap@utfpr.edu.br
+O Câmpus Apucarana da Universidade Tecnológica Federal do Paraná completa, em 2020, 13 anos de atividade no município, oferecendo um ensino público, gratuito e de qualidade à Apucarana e a alunos de outras regiões do Paraná e do Brasil. São ofertados, atualmente, sete Cursos de Graduação no Câmpus, além de dois em nível de Especialização e três de Pós-Graduação. As expectativas depositadas sobre a Universidade vêm sendo atendidas por meio do empenho e trabalho de sua equipe, dos docentes, técnico-administrativos e alunos, em parceria com a comunidade apucaranense. Faz parte do Câmpus a Atlética das Engenharias XII de Março. O contato do DERAC - AP é (43) 3162-1240 ou derac-ap@utfpr.edu.br
 
 
 ### Caso seja útil

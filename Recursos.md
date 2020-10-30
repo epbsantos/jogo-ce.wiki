@@ -102,6 +102,9 @@ O Câmpus Dois Vizinhos é resultado de inúmeros esforços da comunidade Sudo
 
 O Câmpus Francisco Beltrão teve sua incorporação formalizada com a publicação da Portaria Ministerial nº. 1.863, em 30 de novembro de 2006, a partir da incorporação da estrutura do Centro de Educação de Nível Técnico do município (Texcel). O câmpus contribui significativamente para a formação de mão de obra especializada, oportunizando a contratação de profissionais de qualidade e leva avante o desígnio de educar com padrão de excelência adaptando-se aos avanços tecnológicos. Atualmente o Câmpus possui quatro cursos de graduação, três de especialização e dois de pós-graduação. Faz parte do Câmpus a Associação Atlética dos Acadêmicos de Engenharia X de maio. O contato do DERAC - FB é (46) 3520-2607 ou derac-fb@utfpr.edu.br
 
+### UTFPR - Câmpus Guarapuava
+
+As atividades do Câmpus Guarapuava começaram em 2011 contando com uma infraestrutura disponível totalizando 7000 m². São ofertados quatro cursos superiores de graduação e dois de especialização, devidamente autorizados pelo Ministério da Educação (MEC). Uma sólida formação acadêmica é primordial para o futuro profissional. No Câmpus Guarapuava da UTFPR esse conceito vai adiante. Acredita-se que o diferencial de um profissional completo, eficaz e eficiente se dá pela ampliação de seus horizontes, por sua capacitação tecnológica ao mesmo tempo de seu desenvolvimento humanista. Faz parte do Câmpus a Associação Atlética de Engenharias. O contato do DERAC - GP é (42) 3035-8079 Ramal 2300 ou derac-gp@utfpr.edu.br
 
 ### Caso seja útil
 

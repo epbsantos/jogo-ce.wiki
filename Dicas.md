@@ -57,6 +57,22 @@ Cidade: Curitiba
 Mascote: Urso Polar
 Cores: Azul e Amarelo
 
+**5.** ASSOCIAÇÃO ATLÉTICA ACADÊMICA:
+Cidade: Dois Vizinhos 
+Mascote: Galo 
+Cores: Preto e Amarelo
+
+**6.** ASSOCIAÇÃO ATLÉTICA DOS ACADÊMICOS DE ENGENHARIA X de MAIO (AAAE) –
+Cidade: Francisco Beltrão 
+Mascote: Pato 
+Cores: Verde e Amarelo
+
+**7.** - ASSOCIAÇÃO ATLÉTICA DE ENGENHARIAS – ATLÉTICA LOBO –
+Cidade: Guarapuava 
+Mascote: Lobo 
+Cores: Bordo e Bege
+
+
 **8.** XXVI DE NOVEMBRO:
 Cidade: Londrina
 Mascote: Gorila

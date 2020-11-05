@@ -93,6 +93,10 @@ Cidade: Ponta Grossa
 Mascote: Urubu
 Cores: Verde e Preto
 
+**12.** Não há Atlética:
+Cidade: Santa Helena
+
+
 **13.** RAPOSA:
 Cidade: Toledo
 Mascote: Raposa
